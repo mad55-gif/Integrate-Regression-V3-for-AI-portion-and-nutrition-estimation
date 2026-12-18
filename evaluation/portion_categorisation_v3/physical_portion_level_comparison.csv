@@ -1,0 +1,4 @@
+model,evaluation_level,samples,groups,correct_predictions,accuracy_percent,balanced_accuracy_percent,macro_precision_percent,macro_recall_percent,macro_F1_percent,small_recall_percent,medium_recall_percent,large_recall_percent,group_accuracy_percent,mean_ordinal_error,severe_error_percent
+Median Baseline,physical_portion_level,6,2,2,33.33333333333333,33.33333333333333,11.11111111111111,33.33333333333333,16.666666666666664,0.0,100.0,0.0,33.33333333333333,0.6666666666666666,0.0
+Regression V2,physical_portion_level,6,2,3,50.0,50.0,46.666666666666664,50.0,41.26984126984127,50.0,100.0,0.0,50.0,0.5,0.0
+Regression V3,physical_portion_level,6,2,4,66.66666666666666,66.66666666666666,50.0,66.66666666666666,55.55555555555555,0.0,100.0,100.0,66.66666666666666,0.3333333333333333,0.0

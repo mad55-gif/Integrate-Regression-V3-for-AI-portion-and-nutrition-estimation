@@ -1,0 +1,6 @@
+# Tested Python version on the project laptop: 3.12.10
+streamlit==1.67.0
+tensorflow==2.22.0
+numpy
+pandas
+Pillow

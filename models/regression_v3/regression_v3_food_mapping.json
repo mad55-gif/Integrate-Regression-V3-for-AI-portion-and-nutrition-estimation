@@ -1,0 +1,18 @@
+{
+    "Char_Kway_Teow": 0,
+    "ayam_goreng": 1,
+    "burger": 2,
+    "fried_rice": 3,
+    "hainanese_chicken_rice": 4,
+    "idli": 5,
+    "kaya_toast": 6,
+    "laksa": 7,
+    "mixed_rice": 8,
+    "nasi_lemak": 9,
+    "popiah": 10,
+    "rendang_daging": 11,
+    "roti_canai": 12,
+    "satay": 13,
+    "teh_tarik": 14,
+    "tosai": 15
+}

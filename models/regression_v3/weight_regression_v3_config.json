@@ -1,0 +1,121 @@
+{
+    "model_name": "MakanLens Weight Regression V3",
+    "architecture": "EfficientNetB0",
+    "task": "food_weight_regression",
+    "dataset_source": "Manual Malaysian dataset only",
+    "initial_weights": "ImageNet",
+    "image_size": 224,
+    "batch_size": 16,
+    "food_classes": [
+        "Char_Kway_Teow",
+        "ayam_goreng",
+        "burger",
+        "fried_rice",
+        "hainanese_chicken_rice",
+        "idli",
+        "kaya_toast",
+        "laksa",
+        "mixed_rice",
+        "nasi_lemak",
+        "popiah",
+        "rendang_daging",
+        "roti_canai",
+        "satay",
+        "teh_tarik",
+        "tosai"
+    ],
+    "food_mapping": {
+        "Char_Kway_Teow": 0,
+        "ayam_goreng": 1,
+        "burger": 2,
+        "fried_rice": 3,
+        "hainanese_chicken_rice": 4,
+        "idli": 5,
+        "kaya_toast": 6,
+        "laksa": 7,
+        "mixed_rice": 8,
+        "nasi_lemak": 9,
+        "popiah": 10,
+        "rendang_daging": 11,
+        "roti_canai": 12,
+        "satay": 13,
+        "teh_tarik": 14,
+        "tosai": 15
+    },
+    "reference_weights_g": {
+        "Char_Kway_Teow": 400.0,
+        "ayam_goreng": 150.0,
+        "burger": 200.0,
+        "fried_rice": 400.0,
+        "hainanese_chicken_rice": 400.0,
+        "idli": 100.0,
+        "kaya_toast": 80.0,
+        "laksa": 400.0,
+        "mixed_rice": 400.0,
+        "nasi_lemak": 300.0,
+        "popiah": 150.0,
+        "rendang_daging": 150.0,
+        "roti_canai": 100.0,
+        "satay": 60.0,
+        "teh_tarik": 250.0,
+        "tosai": 100.0
+    },
+    "inputs": {
+        "food_image": [
+            224,
+            224,
+            3
+        ],
+        "food_identity": [
+            16
+        ]
+    },
+    "output": "normalised_weight",
+    "weight_conversion": "predicted_normalised_weight * food_reference_weight_g",
+    "preprocessing": {
+        "color_mode": "RGB",
+        "exif_transpose": true,
+        "resize_method": "PIL ImageOps.pad",
+        "interpolation": "Bilinear",
+        "padding_color": [
+            0,
+            0,
+            0
+        ],
+        "pixel_range": [
+            0,
+            255
+        ]
+    },
+    "selected_stage": "Transfer Learning",
+    "selection_metric": "group_MAPE_percent",
+    "validation_metrics": {
+        "image_level": {
+            "MAE_g": 76.22368733088176,
+            "RMSE_g": 83.39931592592112,
+            "MAPE_percent": 31.305363222404765,
+            "mean_bias_g": -21.507596969604492
+        },
+        "group_balanced": {
+            "MAE_g": 76.22368733088176,
+            "RMSE_g": 83.39931592592112,
+            "MAPE_percent": 31.305363222404765,
+            "mean_bias_g": -21.507596969604492
+        }
+    },
+    "training_sample_weight_method": "Uniform",
+    "training_images": 144,
+    "validation_images": 9,
+    "training_groups": 16,
+    "validation_groups": 1,
+    "stage1_epochs_completed": 10,
+    "stage2_epochs_completed": 6,
+    "excluded_foods": [
+        "bak_kut_teh"
+    ],
+    "bak_kut_teh_fallback": "Manual portion input",
+    "serving_weight_verification": "Pending",
+    "test_evaluation_status": "Not performed",
+    "evaluation_status": "Exploratory",
+    "random_seed": 42
+}

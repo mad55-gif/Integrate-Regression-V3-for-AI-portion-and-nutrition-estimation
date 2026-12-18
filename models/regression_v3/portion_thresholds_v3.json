@@ -1,0 +1,128 @@
+{
+    "reference_source": "Predefined manual collection protocol",
+    "method": "Midpoint thresholds",
+    "boundary_rule": {
+        "Small": "weight < T1",
+        "Medium": "T1 <= weight < T2",
+        "Large": "weight >= T2"
+    },
+    "thresholds": {
+        "Char_Kway_Teow": {
+            "small_reference_g": 200,
+            "medium_reference_g": 400,
+            "large_reference_g": 600,
+            "small_medium_boundary_g": 300.0,
+            "medium_large_boundary_g": 500.0
+        },
+        "ayam_goreng": {
+            "small_reference_g": 75,
+            "medium_reference_g": 150,
+            "large_reference_g": 225,
+            "small_medium_boundary_g": 112.5,
+            "medium_large_boundary_g": 187.5
+        },
+        "burger": {
+            "small_reference_g": 100,
+            "medium_reference_g": 200,
+            "large_reference_g": 300,
+            "small_medium_boundary_g": 150.0,
+            "medium_large_boundary_g": 250.0
+        },
+        "fried_rice": {
+            "small_reference_g": 200,
+            "medium_reference_g": 400,
+            "large_reference_g": 600,
+            "small_medium_boundary_g": 300.0,
+            "medium_large_boundary_g": 500.0
+        },
+        "hainanese_chicken_rice": {
+            "small_reference_g": 200,
+            "medium_reference_g": 400,
+            "large_reference_g": 600,
+            "small_medium_boundary_g": 300.0,
+            "medium_large_boundary_g": 500.0
+        },
+        "idli": {
+            "small_reference_g": 50,
+            "medium_reference_g": 100,
+            "large_reference_g": 150,
+            "small_medium_boundary_g": 75.0,
+            "medium_large_boundary_g": 125.0
+        },
+        "kaya_toast": {
+            "small_reference_g": 40,
+            "medium_reference_g": 80,
+            "large_reference_g": 120,
+            "small_medium_boundary_g": 60.0,
+            "medium_large_boundary_g": 100.0
+        },
+        "laksa": {
+            "small_reference_g": 200,
+            "medium_reference_g": 400,
+            "large_reference_g": 600,
+            "small_medium_boundary_g": 300.0,
+            "medium_large_boundary_g": 500.0
+        },
+        "mixed_rice": {
+            "small_reference_g": 200,
+            "medium_reference_g": 400,
+            "large_reference_g": 600,
+            "small_medium_boundary_g": 300.0,
+            "medium_large_boundary_g": 500.0
+        },
+        "nasi_lemak": {
+            "small_reference_g": 150,
+            "medium_reference_g": 300,
+            "large_reference_g": 450,
+            "small_medium_boundary_g": 225.0,
+            "medium_large_boundary_g": 375.0
+        },
+        "popiah": {
+            "small_reference_g": 75,
+            "medium_reference_g": 150,
+            "large_reference_g": 225,
+            "small_medium_boundary_g": 112.5,
+            "medium_large_boundary_g": 187.5
+        },
+        "rendang_daging": {
+            "small_reference_g": 75,
+            "medium_reference_g": 150,
+            "large_reference_g": 225,
+            "small_medium_boundary_g": 112.5,
+            "medium_large_boundary_g": 187.5
+        },
+        "roti_canai": {
+            "small_reference_g": 50,
+            "medium_reference_g": 100,
+            "large_reference_g": 200,
+            "small_medium_boundary_g": 75.0,
+            "medium_large_boundary_g": 150.0
+        },
+        "satay": {
+            "small_reference_g": 30,
+            "medium_reference_g": 60,
+            "large_reference_g": 105,
+            "small_medium_boundary_g": 45.0,
+            "medium_large_boundary_g": 82.5
+        },
+        "teh_tarik": {
+            "small_reference_g": 150,
+            "medium_reference_g": 250,
+            "large_reference_g": 350,
+            "small_medium_boundary_g": 200.0,
+            "medium_large_boundary_g": 300.0
+        },
+        "tosai": {
+            "small_reference_g": 50,
+            "medium_reference_g": 100,
+            "large_reference_g": 200,
+            "small_medium_boundary_g": 75.0,
+            "medium_large_boundary_g": 150.0
+        }
+    },
+    "excluded_foods": [
+        "bak_kut_teh"
+    ],
+    "fallback": "Manual portion input",
+    "official_serving_standard": false
+}
